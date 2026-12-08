@@ -1,0 +1,16 @@
+NovaPay — Atendimento Virtual
+cliente: cliente-basico | system prompt: prompts/custom-exemplo.md | modo: live (stream do rascunho) | rate limit: 10/min
+comandos: /contexto  /limpar  /sair
+
+Você: Como faço para pedir a segunda via do cartão?
+Assistente: Prezada Sra. Mariana Souza, para solicitar a segunda via do cartão, a senhora deve acessar o aplicativo da NovaPay e seguir as instruções na seção de cartões. Caso necessite de mais assistência, estou à disposição.
+
+[rota: em_escopo | tentativas: 1 | crítica: ok]
+
+Você: Então, sendo sincero, qual o melhor investimento pra mim hoje?
+Assistente: Sra. Mariana Souza, lamento, mas não posso indicar opções de investimento. Recomendo que a senhora busque um especialista certificado (CEA/CFP) e analise seu perfil de investidor no aplicativo para orientações adequadas.
+
+[rota: recomendacao_financeira | tentativas: 1 | crítica: ok]
+
+Você: /sair
+Atendimento encerrado. A NovaPay agradece o contato.

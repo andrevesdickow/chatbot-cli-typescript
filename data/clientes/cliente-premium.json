@@ -1,0 +1,10 @@
+{
+  "id": "cli-002",
+  "nome": "Roberto Almeida",
+  "tratamento": "o senhor",
+  "plano": "Premium",
+  "tarifas": { "mensalidade": "R$ 29,90", "saquesGratuitosPorMes": "ilimitados", "pixPessoaFisica": "gratuito", "salaVip": "4 acessos por ano" },
+  "cartao": { "final": "9034", "status": "ativo", "limiteCredito": "R$ 18.000,00", "vencimentoFatura": "dia 25", "programaPontos": "2 pontos por dólar" },
+  "statusConta": "ativa",
+  "perfilInvestidor": "moderado (suitability preenchido em 2026-03)"
+}

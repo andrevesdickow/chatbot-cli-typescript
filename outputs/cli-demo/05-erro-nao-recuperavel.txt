@@ -1,0 +1,12 @@
+NovaPay — Atendimento Virtual
+cliente: cliente-basico | system prompt: prompts/global.md (padrão) | modo: seguro (crítica antes de exibir) | rate limit: 10/min
+comandos: /contexto  /limpar  /sair
+
+Você: Qual a tarifa do Pix?
+(analisando e verificando conformidade...)
+Assistente: Pedimos desculpas, mas no momento não foi possível processar sua solicitação. Por gentileza, tente novamente em instantes.
+
+[erro] 401 Error: 401 Incorrect API key provided: sk-invalida. You can find your API key at https://platform.openai.com/account/api-keys.
+
+Você: /sair
+Atendimento encerrado. A NovaPay agradece o contato.

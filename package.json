@@ -1,0 +1,18 @@
+{
+  "name": "m3-capstone-fintech-atendimento",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "env:setup": "cp .env.example .env.local",
+    "chat": "node --env-file=.env.local src/chatbot.ts",
+    "eval": "node --env-file=.env.local src/eval/runEval.ts",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "openai": "^7.71.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

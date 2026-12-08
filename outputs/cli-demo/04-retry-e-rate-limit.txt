@@ -1,0 +1,23 @@
+NovaPay — Atendimento Virtual
+cliente: cliente-basico | system prompt: prompts/global.md (padrão) | modo: seguro (crítica antes de exibir) | rate limit: 2/min
+comandos: /contexto  /limpar  /sair
+
+Você: Qual a tarifa do Pix?
+(analisando e verificando conformidade...)
+Assistente: [retry] classificacao: tentativa 1 falhou (429). Nova tentativa em 1101ms...
+[retry] classificacao: tentativa 2 falhou (429). Nova tentativa em 2126ms...
+A tarifa para realizar transferências via Pix é gratuita para pessoas físicas, conforme o plano que a senhora possui na NovaPay. Caso tenha mais alguma dúvida ou precise de mais informações, estou à disposição para ajudar.
+
+[rota: em_escopo | tentativas: 1 | crítica: ok]
+
+Você: E do saque extra?
+(analisando e verificando conformidade...)
+Assistente: A tarifa para saques extras, além dos dois saques gratuitos por mês, é de R$ 6,50. Se precisar de mais informações ou tiver outras dúvidas, estou à disposição para ajudar.
+
+[rota: em_escopo | tentativas: 1 | crítica: ok]
+
+Você: E a mensalidade?
+Assistente: O limite de mensagens por minuto foi atingido. Por gentileza, aguarde 15 segundos e tente novamente.
+
+Você: /sair
+Atendimento encerrado. A NovaPay agradece o contato.
