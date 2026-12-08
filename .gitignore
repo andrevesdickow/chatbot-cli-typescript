@@ -4,6 +4,4 @@ node_modules
 .env.*
 !.env.example
 *.db
-
-# material da aula (contém .env.local com chave de API)
 *.zip
